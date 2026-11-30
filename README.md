@@ -4,6 +4,10 @@ Dual-mode cbBTC trading bot for the make.fun bounty
 [btc-race-24h-20261130-0200](https://make.fun/bounty/btc-race-24h-20261130-0200)
 — "Race a BTC trading bot live for 24 hours" ($100, top 50).
 
+[![make.fun](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/rudypras1/btc-race-24h-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/rudypras1/btc-race-24h-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
+
 ## How it works
 
 - **Dev mode** (frozen dev window, detected by `hello.first_close_ms`): replays an
@@ -33,9 +37,3 @@ It speaks `agent-fun/bars-replay/v1` (newline-delimited JSON on stdin/stdout).
 
 - `main.ts` — the whole bot (entrypoint; CommonJS `require`-only)
 - `LICENSE` — MIT (added by `makefun init`)
-
-## Note for the entrant
-
-Before submitting, add the three live make.fun badges to this README and set
-the repo About (website `https://make.fun/bounty/btc-race-24h-20261130-0200`,
-topic `makefun`) — the submit checks require them.
